@@ -6,3 +6,4 @@
 
 * [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)
 * [Oportunidades — estado vazio](Oportunidades-Estado-Vazio-e-Filtros)
+* [Oportunidades — ordenação por data de retorno](Oportunidades-Ordenacao-por-Data-de-Retorno)
