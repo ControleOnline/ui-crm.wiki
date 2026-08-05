@@ -52,12 +52,14 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## Documentação técnica
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+- [Oportunidades — estado vazio e filtros](Oportunidades-Estado-Vazio-e-Filtros)
 
 ## Documentação técnica (por categoria)
 
 ### Fluxos de negócio — CRM
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+- [Oportunidades — estado vazio e filtros](Oportunidades-Estado-Vazio-e-Filtros)
 
 ### Como o CRM se encaixa no app
 

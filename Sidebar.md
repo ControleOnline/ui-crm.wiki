@@ -5,3 +5,4 @@
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 
 * [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)
+* [Oportunidades — estado vazio](Oportunidades-Estado-Vazio-e-Filtros)
