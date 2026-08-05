@@ -52,3 +52,26 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## Documentação técnica
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+
+## Documentação técnica (por categoria)
+
+### Fluxos de negócio — CRM
+
+- [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+
+### Como o CRM se encaixa no app
+
+| `APP_TYPE` | Papel |
+| --- | --- |
+| **CRM** | Visão comercial (este módulo) |
+| **MANAGER** | Backoffice; gestão de comissões/vendedores no detalhe |
+| **POS / SHOP / …** | Não donos deste fluxo comercial |
+
+### Módulos do mesmo fluxo
+
+| Módulo | Wiki |
+| --- | --- |
+| `ui-customers` | https://github.com/ControleOnline/ui-customers/wiki |
+| `api-platform-people` | https://github.com/ControleOnline/api-platform-people/wiki |
+| App home | https://github.com/ControleOnline/app-community/wiki |
+| Visões (`MODOS_OPERACAO`) | https://github.com/ControleOnline/app-community/blob/master/MODOS_OPERACAO.md |
