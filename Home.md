@@ -54,6 +54,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
 - [Oportunidades — estado vazio e filtros](Oportunidades-Estado-Vazio-e-Filtros)
 - [Oportunidades — ordenação por data de retorno](Oportunidades-Ordenacao-por-Data-de-Retorno)
+- [Royalties a pagar — visão Franqueado](Royalties-a-pagar-Franqueado)
 
 ## Documentação técnica (por categoria)
 
@@ -62,6 +63,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
 - [Oportunidades — estado vazio e filtros](Oportunidades-Estado-Vazio-e-Filtros)
 - [Oportunidades — ordenação por data de retorno](Oportunidades-Ordenacao-por-Data-de-Retorno)
+- [Royalties a pagar — visão Franqueado](Royalties-a-pagar-Franqueado)
 
 ### Como o CRM se encaixa no app
 
